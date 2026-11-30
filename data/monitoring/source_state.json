@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": null,
+      "etag": "\"3a40c71930c5a1ad6cb8bdf09a0c977b\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -18,17 +18,17 @@
       "url": "https://www.barrick.com/English/investors/presentations/default.aspx"
     },
     "ADM.L:official_results": {
-      "etag": "\"1795519225\"",
+      "etag": "\"1796051220\"",
       "fingerprint": "35a5fce5ae9de5ac8c38c714b30fdc62caf8fb3d6cc9d4c0fa3a10e3ac9d3546",
-      "last_modified": "Tue, 24 Nov 2026 11:20:25 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:07:00 GMT",
       "last_observed_change_at": "2026-10-06T11:50:46Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 255,
+        "link_count": 257,
         "selected_link_count": 5,
-        "visible_text_chars": 10726
+        "visible_text_chars": 10790
       },
       "ticker": "ADM.L",
       "url": "https://admiralgroup.co.uk/investor-relations/results-reports-and-presentations"
@@ -82,7 +82,7 @@
       "url": "https://www.croda.com/en-gb/investors/results-presentations-and-reports"
     },
     "DKS:official_results": {
-      "etag": "\"0568d0b16bb9e260465eb5d69cfd5d88\"",
+      "etag": "\"e8fc22d7e7ba6447e5bbda5ca01ff8ba\"",
       "fingerprint": "e19155de793bb7b1ebcd2dad2a91a501108581eb9817db91f374d093859ef881",
       "last_modified": null,
       "last_observed_change_at": "2026-11-25T14:28:54Z",
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"6ca82ab02f1e0ec0e9da9da57e72d5d0\"",
+      "etag": "\"4c85979db508401349a48964d7681fad\"",
       "fingerprint": "344d1f2462e2f2f9fd5eaf60f95e4a5337374e0eadf936b0d76c3f70714c22e0",
       "last_modified": null,
       "last_observed_change_at": "2026-10-31T10:26:05Z",
@@ -146,7 +146,7 @@
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
     },
     "FUL:official_results": {
-      "etag": "\"e2d3fc713ea7d53bbf03877ee2702fd6\"",
+      "etag": "\"01de7130df1e47a2607385a8a1c1424e\"",
       "fingerprint": "efb107c117ecac3d55592c9fce6955d5e5ca72a50b5bd8b35d0636f97c2467f8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -178,9 +178,9 @@
       "url": "https://www.imcdgroup.com/investors/investor-news"
     },
     "LEU:official_results": {
-      "etag": "\"1795528266\"",
+      "etag": "\"1795557903\"",
       "fingerprint": "79f4c0b066f46eb463ee91bc9d99ce537e413707bdf654c0cd6b0e1e48c9f869",
-      "last_modified": "Tue, 24 Nov 2026 13:51:06 GMT",
+      "last_modified": "Tue, 24 Nov 2026 22:05:03 GMT",
       "last_observed_change_at": "2026-11-24T14:55:45Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
@@ -194,7 +194,7 @@
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"e50c5f8cf38afbd555057a84ca92f9f4\"",
+      "etag": "\"bfbad2155f3fe40c9b1ddaf79d289063\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -226,7 +226,7 @@
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": "\"343034ca3d9cf405cbdacf70c51e754c\"",
+      "etag": null,
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -234,17 +234,17 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 32,
+        "link_count": 33,
         "selected_link_count": 2,
-        "visible_text_chars": 3822
+        "visible_text_chars": 3821
       },
       "ticker": "OKLO",
       "url": "https://investor.oklo.com/overview/default.aspx"
     },
     "PLMR:official_results": {
-      "etag": "\"1795532161\"",
+      "etag": "\"1796039626\"",
       "fingerprint": "1ec2948a64eb167a7be38d605658e796ce7072ed670eb9ebb7ff26b4776f77c2",
-      "last_modified": "Tue, 24 Nov 2026 14:56:01 GMT",
+      "last_modified": "Mon, 30 Nov 2026 11:53:46 GMT",
       "last_observed_change_at": "2026-11-24T14:55:45Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
@@ -274,7 +274,7 @@
       "url": "https://powellindustriesinc.gcs-web.com/"
     },
     "ROR.L:reporting_centre": {
-      "etag": "W/\"dzw6ar8bpx63w4\"",
+      "etag": "W/\"10fwul0yne963w0\"",
       "fingerprint": "50270e228d7a6dd3289591e371aa9fb2de972918fddba343ab2ccfd1bff35ad2",
       "last_modified": null,
       "last_observed_change_at": "2026-11-18T13:08:37Z",
@@ -306,9 +306,9 @@
       "url": "https://www.snapon.com/EN/Investors/Financial-Information/Quarterly-Earnings"
     },
     "TMDX:official_results": {
-      "etag": "\"1795190766\"",
+      "etag": "\"1795785091\"",
       "fingerprint": "914a1e0e96b8d9d24362963623b3c0dc131b199dceaca2290feacfb8403adff5",
-      "last_modified": "Fri, 20 Nov 2026 16:06:06 GMT",
+      "last_modified": "Fri, 27 Nov 2026 13:11:31 GMT",
       "last_observed_change_at": "2026-11-24T14:55:45Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
@@ -322,7 +322,7 @@
       "url": "https://investors.transmedics.com/news-releases/"
     },
     "TXRH:official_results": {
-      "etag": "\"fa2a9e5ed853239019389c9d2b940731\"",
+      "etag": null,
       "fingerprint": "b1c70e85ef76889531b85bfaa1ee9b6c46a22cb481b11fe66f0e46aed88b2211",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -330,17 +330,17 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 30,
         "selected_link_count": 5,
-        "visible_text_chars": 1470
+        "visible_text_chars": 1458
       },
       "ticker": "TXRH",
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1795933656\"",
+      "etag": "\"1796052417\"",
       "fingerprint": "e83520a579e7015391c10def313f61041fe60f86bc589ff0a082ed644b2659a0",
-      "last_modified": "Sun, 29 Nov 2026 06:27:36 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:26:57 GMT",
       "last_observed_change_at": "2026-10-06T12:00:22Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
@@ -354,7 +354,7 @@
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": "\"67084b7d55f65cfac76b5fff8d24d555\"",
+      "etag": "\"8965a8feb9e6b4311de32002aeb910b0\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",

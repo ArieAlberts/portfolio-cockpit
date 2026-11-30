@@ -64,7 +64,7 @@
       ],
       "etag": null,
       "fingerprint": "83744010bafb7846379d2ae685d7ca53f747ecdc65a6fc32fb1d340b7395f65c",
-      "last_modified": "Fri, 27 Nov 2026 12:49:25 GMT",
+      "last_modified": "Sun, 29 Nov 2026 22:12:07 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ARHS",
@@ -83,7 +83,7 @@
       ],
       "etag": null,
       "fingerprint": "9fdc1418e0660f9be6d772637bc8053ec8d5ee133921b5c22b5e4d186fff8992",
-      "last_modified": "Sun, 29 Nov 2026 13:13:48 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:14:20 GMT",
       "last_observed_change_at": "2026-11-10T12:42:55Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ARK.PA",
@@ -120,9 +120,9 @@
       "dependent_targets": [
         "DKS"
       ],
-      "etag": "\"1795532179\"",
+      "etag": "\"1796049600\"",
       "fingerprint": "6b7372981a52f7ac8455a967a951261c48ef11c2e7a2d1e773a2db5c1e31b4ea",
-      "last_modified": "Tue, 24 Nov 2026 14:56:19 GMT",
+      "last_modified": "Mon, 30 Nov 2026 14:40:00 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ASO",
@@ -235,9 +235,9 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": "\"1795529372\"",
+      "etag": "\"1796051257\"",
       "fingerprint": "9a0f92aafef182b8c108d4ef30424e89f666ba2d1cc4433c3bfb53d22885af77",
-      "last_modified": "Tue, 24 Nov 2026 14:09:32 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:07:37 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "BLMN",
@@ -292,7 +292,7 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": "\"1dc36cf2d864895841f97968cf75b073\"",
+      "etag": "\"844653a04e29035c86468c8d5425cafb\"",
       "fingerprint": "09e4d9129f3d7ac9a9689d7336bde313ff655fe5fe161c87eb15cb0701826697",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -313,7 +313,7 @@
       ],
       "etag": null,
       "fingerprint": "dc3b8e43d115ac937517867730fccd677a084787e7c6cb682eac962b33b53d7a",
-      "last_modified": "Sun, 29 Nov 2026 06:41:08 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:34:58 GMT",
       "last_observed_change_at": "2026-11-18T13:08:56Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "CARR",
@@ -330,9 +330,9 @@
       "dependent_targets": [
         "LEU"
       ],
-      "etag": "W/\"1795955577\"",
+      "etag": "W/\"1796049965\"",
       "fingerprint": "4a5ba33ec051aa231ad5f0771acfefefd702ae43a6fa1445eee9153d78ab169d",
-      "last_modified": "Sun, 29 Nov 2026 12:32:57 GMT",
+      "last_modified": "Mon, 30 Nov 2026 14:46:05 GMT",
       "last_observed_change_at": "2026-11-06T12:10:51Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "CCJ",
@@ -387,7 +387,7 @@
       "dependent_targets": [
         "MSM"
       ],
-      "etag": "\"ef224380ba594b9657a0cffc0fc54f82\"",
+      "etag": null,
       "fingerprint": "d64169d57d51f0a42f2bc89c76cbfc3fcb8b3648c845a1eab3fe38ad5fbb8a5c",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -396,7 +396,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 24,
+        "link_count": 25,
         "selected_link_count": 5,
         "visible_text_chars": 5521
       },
@@ -406,7 +406,7 @@
       "dependent_targets": [
         "ROR.L"
       ],
-      "etag": "\"3295bbca9a47ddb32facd2933f52eda7\"",
+      "etag": "\"0033f4eab68939bb99fa521486fa1b39\"",
       "fingerprint": "2d87c3f10d908f82423a30a87d63fd7dce2400b4cd240d8a1a079c10f9a511df",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -444,7 +444,7 @@
       "dependent_targets": [
         "CAP.PA"
       ],
-      "etag": "\"d43767f48f8bfc7d4d97bf0fd1338ede\"",
+      "etag": null,
       "fingerprint": "53cda94e5b54dec55f6e31095642ca85a7ab9b06fdb2604c6ee437693e2c0f02",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -453,9 +453,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 109,
+        "link_count": 110,
         "selected_link_count": 7,
-        "visible_text_chars": 48198
+        "visible_text_chars": 48179
       },
       "url": "https://investors.cognizant.com/news-and-events/news/news-details/2026/Cognizant-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -464,7 +464,7 @@
         "EMN",
         "ESI"
       ],
-      "etag": null,
+      "etag": "\"8fec358c74031ac1326b15e8b322a1d5\"",
       "fingerprint": "d951837de0853e0af1081c79de3cabea2f933cade75347921c80e536033e3a94",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -473,9 +473,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 38,
+        "link_count": 37,
         "selected_link_count": 4,
-        "visible_text_chars": 49248
+        "visible_text_chars": 49269
       },
       "url": "https://www.investors.dupont.com/news-and-media/press-release-details/2026/DuPont-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -502,9 +502,9 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"1795501181\"",
+      "etag": "\"1795970780\"",
       "fingerprint": "cf757d2197ce342859ce7af23b69ea0539a1bfcbd4bb05ea6a64740e26a6133a",
-      "last_modified": "Tue, 24 Nov 2026 06:19:41 GMT",
+      "last_modified": "Sun, 29 Nov 2026 16:46:20 GMT",
       "last_observed_change_at": "2026-10-06T11:51:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "DOV",
@@ -521,7 +521,7 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": null,
+      "etag": "\"8d46cd9795d023485e38f7f35557bcad\"",
       "fingerprint": "65186bf7bd4022b1dc9c9be5b920378b3c41269d87f91f2d5079a426e1cdf776",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -540,9 +540,9 @@
       "dependent_targets": [
         "CRDA.L"
       ],
-      "etag": "\"6a703-66164b42bbf64\"",
+      "etag": "\"6a703-66179391c5752\"",
       "fingerprint": "b0e446d3d2e5e0f417361082477f6bd38e7328c8b59e54f5c95fdc23edcccce1",
-      "last_modified": "Sun, 29 Nov 2026 06:50:07 GMT",
+      "last_modified": "Mon, 30 Nov 2026 07:18:57 GMT",
       "last_observed_change_at": "2026-11-26T13:57:43Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "DSFIR.AS",
@@ -559,7 +559,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"f262da5ff24ffb4f58a3d0688167cae6\"",
+      "etag": "\"509e5d46d37d9f870aa053850e58ed74\"",
       "fingerprint": "40fe6837388d97256934fce775b7a1189cd738f1ce28867c66ca5635f4456487",
       "last_modified": null,
       "last_observed_change_at": "2026-10-30T10:54:23Z",
@@ -578,7 +578,7 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": null,
+      "etag": "\"7a38a5ae487ae83ef38e4c8474b3e24a\"",
       "fingerprint": "d377b0e4c729f72a4bd0bba3fe623e0d99829fc5a8515e60b2d2a21feb41d3de",
       "last_modified": null,
       "last_observed_change_at": "2026-10-29T10:56:21Z",
@@ -587,7 +587,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 28,
         "selected_link_count": 5,
         "visible_text_chars": 1980
       },
@@ -616,7 +616,7 @@
       "dependent_targets": [
         "CAP.PA"
       ],
-      "etag": null,
+      "etag": "\"ec2d1240218fac199f88e123f8d6b23e\"",
       "fingerprint": "6f3cc05ab04f0e2222d36084050ebe11f1135f2c6e6331ba5765e1ce64335a5d",
       "last_modified": null,
       "last_observed_change_at": "2026-11-21T12:44:07Z",
@@ -625,7 +625,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 137,
+        "link_count": 136,
         "selected_link_count": 9,
         "visible_text_chars": 26982
       },
@@ -635,7 +635,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"e90e8d064ebd11e1e93b428644c4e7cd\"",
+      "etag": "\"a1f9901bcb37d499ca11d00326190e6b\"",
       "fingerprint": "b65c1b3b53c0fe71ccd7ac6b167bd69ff15f7aeca45d9481221e67470f292da6",
       "last_modified": null,
       "last_observed_change_at": "2026-11-04T12:13:50Z",
@@ -770,7 +770,7 @@
       ],
       "etag": null,
       "fingerprint": "a7be7617c4da36d17f9d7cfcaed622b543abfcb800e1f8fb98b11d044a5abdad",
-      "last_modified": "Sun, 29 Nov 2026 13:28:46 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:35:11 GMT",
       "last_observed_change_at": "2026-11-17T13:31:50Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "G.MI",
@@ -787,9 +787,9 @@
       "dependent_targets": [
         "CAP.PA"
       ],
-      "etag": "\"1795940060\"",
+      "etag": "\"1796052070\"",
       "fingerprint": "273d7a30b70880689aaabd432f53caf734e013de127e9016d475953e9cf8c13f",
-      "last_modified": "Sun, 29 Nov 2026 08:14:20 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:21:10 GMT",
       "last_observed_change_at": "2026-11-14T11:33:33Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "GIB.A.TO",
@@ -825,9 +825,9 @@
       "dependent_targets": [
         "POWL"
       ],
-      "etag": "\"1794938813\"",
+      "etag": "\"1795807846\"",
       "fingerprint": "d8ed6fa75b3203f051e499992d5495912ee6d0bbc4243515fa2d3dbe71d2c70a",
-      "last_modified": "Tue, 17 Nov 2026 18:06:53 GMT",
+      "last_modified": "Fri, 27 Nov 2026 19:30:46 GMT",
       "last_observed_change_at": "2026-11-24T14:56:15Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "GNRC",
@@ -844,7 +844,7 @@
       "dependent_targets": [
         "MSM"
       ],
-      "etag": "\"2c71dcf57a7d08a8f730418a8c6e3d4f\"",
+      "etag": "\"cfcf56e05f29e36b66a59e6c136e53c9\"",
       "fingerprint": "b0702f84bf0cd409a8091f511dcab1a8b23218142a846b8b695d95a58686adc8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -863,7 +863,7 @@
       "dependent_targets": [
         "ERO"
       ],
-      "etag": "\"b5791f7ea63a40bde69adfd547d576aa\"",
+      "etag": "\"fd22aa841df54c5facebc6f9700f2ece\"",
       "fingerprint": "65170d1589f5b9b75030caf62268d79700c9708e9dcbff77e3f5c18cbfd378dd",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -939,9 +939,9 @@
       "dependent_targets": [
         "POWL"
       ],
-      "etag": "\"1795433303\"",
+      "etag": "\"1796007382\"",
       "fingerprint": "a2068054996d38e7664c073fe3be8c8bdf8501f301d1da07822ac10d0f142f98",
-      "last_modified": "Mon, 23 Nov 2026 11:28:23 GMT",
+      "last_modified": "Mon, 30 Nov 2026 02:56:22 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "HUBB",
@@ -996,7 +996,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"c0ca72af89965f01a86c8dd03462890b\"",
+      "etag": "\"cf18a8378bde657a712c0be13fffc4d6\"",
       "fingerprint": "e6f61ac6865bd378f69c6d599bcddb49d6605ce56f9d09b753b025f4a1ef852f",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -1015,7 +1015,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": null,
+      "etag": "\"6ba0930981d3d92d6bfff76d75da1a36\"",
       "fingerprint": "04f3383633135b57577327d6cb6a39031b46aafb446c7b6684c93429c08b2736",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1026,7 +1026,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 38,
         "selected_link_count": 4,
-        "visible_text_chars": 20664
+        "visible_text_chars": 20677
       },
       "url": "https://investor.itw.com/news-and-events/news/news-details/2026/ITW-Reports-Second-Quarter-2026-Results-and-Raises-Full-Year-2026-Guidance/default.aspx"
     },
@@ -1055,7 +1055,7 @@
       ],
       "etag": null,
       "fingerprint": "3f14bc0755c18ba43fe75ec2a910f43cfd5d5199b5cca00ee36337a5b43039fa",
-      "last_modified": "Thu, 26 Nov 2026 14:23:50 GMT",
+      "last_modified": "Thu, 26 Nov 2026 14:42:10 GMT",
       "last_observed_change_at": "2026-11-19T13:18:48Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "JD.L",
@@ -1091,7 +1091,7 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": null,
+      "etag": "\"4c3aa971343001a7653de94ec11981b0\"",
       "fingerprint": "5b66cd801e2b0bf01c9c219f37a842225ccd1db78cb119fbc1bd8679df417df7",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1100,9 +1100,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 24,
+        "link_count": 23,
         "selected_link_count": 4,
-        "visible_text_chars": 23970
+        "visible_text_chars": 23979
       },
       "url": "https://ir.kinsalecapitalgroup.com/news/news-details/2026/Kinsale-Capital-Group-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -1110,9 +1110,9 @@
       "dependent_targets": [
         "ESI"
       ],
-      "etag": "\"1795106668\"",
+      "etag": "\"1795106222\"",
       "fingerprint": "16ae3e9fbb58a41469173524b8d71eafbfe6ccbc06e952573774e95dfb4fd99e",
-      "last_modified": "Thu, 19 Nov 2026 16:44:28 GMT",
+      "last_modified": "Thu, 19 Nov 2026 16:37:02 GMT",
       "last_observed_change_at": "2026-11-24T14:56:15Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "KWR",
@@ -1129,7 +1129,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": null,
+      "etag": "\"2361bff542b2c31a4f221355b99f975f\"",
       "fingerprint": "5f08d5baf39aa599333b02b115c1cf8c21dc09734e1c161bc7ed655402dbf476",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1138,9 +1138,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 35,
+        "link_count": 34,
         "selected_link_count": 6,
-        "visible_text_chars": 27343
+        "visible_text_chars": 27375
       },
       "url": "https://ir.lincolnelectric.com/news/news-details/2026/Lincoln-Electric-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -1148,9 +1148,9 @@
       "dependent_targets": [
         "MOD"
       ],
-      "etag": "\"1794887376\"",
+      "etag": "\"1795792090\"",
       "fingerprint": "e3813fd154be667ac09da37844a4a0c49e1891e66aad06731f0df9b33ed75c8b",
-      "last_modified": "Tue, 17 Nov 2026 03:49:36 GMT",
+      "last_modified": "Fri, 27 Nov 2026 15:08:10 GMT",
       "last_observed_change_at": "2026-11-24T14:56:15Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "LII",
@@ -1159,7 +1159,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 38,
         "selected_link_count": 6,
-        "visible_text_chars": 2887
+        "visible_text_chars": 2899
       },
       "url": "https://investor.lennox.com/"
     },
@@ -1187,9 +1187,9 @@
         "ERO"
       ],
       "etag": null,
-      "fingerprint": "4909e9ee95c6bb1ab87ac6c305a9dd37c3fc48f000c1fc9f7a6b766fbc127d33",
+      "fingerprint": "60e6e26d999af5c971ebaa4002f3a2157755a663de0f46d58775639d653a7213",
       "last_modified": null,
-      "last_observed_change_at": "2026-11-29T13:28:21Z",
+      "last_observed_change_at": "2026-11-30T15:34:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "LUN.TO",
       "source_quality": "HIGH",
@@ -1281,9 +1281,9 @@
       "dependent_targets": [
         "ESI"
       ],
-      "etag": "\"1795039383\"",
+      "etag": "\"1795726395\"",
       "fingerprint": "fe852e77c9db12438135b769a6d929a551c38344c0fb956dddf99adfad8ce209",
-      "last_modified": "Wed, 18 Nov 2026 22:03:03 GMT",
+      "last_modified": "Thu, 26 Nov 2026 20:53:15 GMT",
       "last_observed_change_at": "2026-11-24T14:56:15Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "MKSI",
@@ -1319,9 +1319,9 @@
       "dependent_targets": [
         "OKLO"
       ],
-      "etag": "\"1795519388\"",
+      "etag": "\"1795792940\"",
       "fingerprint": "6aa3084a95cfceb962bc172f6f71eaa3923af31eb6ec10dfe828d54b081c6a49",
-      "last_modified": "Tue, 24 Nov 2026 11:23:08 GMT",
+      "last_modified": "Fri, 27 Nov 2026 15:22:20 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "NNE",
@@ -1339,7 +1339,7 @@
         "MOD",
         "POWL"
       ],
-      "etag": null,
+      "etag": "\"f12eb7f941d4260f1657fd6236498062\"",
       "fingerprint": "e3e91dfea61d4ceb8366227de37b4b9e55256d1b36f3bcb7df75a5eac5d7a9b5",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -1348,9 +1348,9 @@
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 109,
+        "link_count": 108,
         "selected_link_count": 3,
-        "visible_text_chars": 6233
+        "visible_text_chars": 6236
       },
       "url": "https://investors.nvent.com/investor-relations/default.aspx"
     },
@@ -1358,7 +1358,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"aa301290e3d9b2c614ed0221d8d18bba\"",
+      "etag": "\"8428816dfd1073b51a173ce5cb8e7d4f\"",
       "fingerprint": "80e0cb0d5f7c6189fd13320b747ba7ada148791bb680aa619bead5f6f8910b09",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1415,7 +1415,7 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": null,
+      "etag": "\"cf48eea9f0a70b19e5f7970f1010075f\"",
       "fingerprint": "d33170578208f54eeada5c1ef7ac8311ac84d77036f3b73c814338b82b42fbf4",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1424,9 +1424,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 28,
         "selected_link_count": 5,
-        "visible_text_chars": 20707
+        "visible_text_chars": 20711
       },
       "url": "https://investors.rlicorp.com/news/news-details/2026/RLI-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -1453,7 +1453,7 @@
       "dependent_targets": [
         "POWL"
       ],
-      "etag": "\"7d15fc1f81fef1f226be343e9da37db5\"",
+      "etag": "\"f162e7b6b6df545463313e2359fc80dd\"",
       "fingerprint": "da59da4cee71fd7cce92c28a5b490edc68d93711cd49545d5c26209ba0ef0379",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1472,7 +1472,7 @@
       "dependent_targets": [
         "ASR"
       ],
-      "etag": "\"-778885192\"",
+      "etag": "\"-510310638\"",
       "fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1512,7 +1512,7 @@
       ],
       "etag": null,
       "fingerprint": "3004330d48014557b2ab2b3c48bfae01a8de4de31fc6defa03096b9062408100",
-      "last_modified": "Sun, 29 Nov 2026 10:21:59 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:29:40 GMT",
       "last_observed_change_at": "2026-10-23T09:24:05Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SIKA.SW",
@@ -1529,9 +1529,9 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": "\"1795418937\"",
+      "etag": "\"1796052938\"",
       "fingerprint": "f4cfe04974b1b65824dbc01bf9c37d8ab00e53103f998dcb91ab31988e097fe7",
-      "last_modified": "Mon, 23 Nov 2026 07:28:57 GMT",
+      "last_modified": "Mon, 30 Nov 2026 15:35:38 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SKWD",
@@ -1578,7 +1578,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 191,
         "selected_link_count": 152,
-        "visible_text_chars": 12912
+        "visible_text_chars": 12892
       },
       "url": "https://www.soprasteria.com/investors/financial-publications-reports/results-presentation"
     },
@@ -1586,7 +1586,7 @@
       "dependent_targets": [
         "WKL"
       ],
-      "etag": "\"2db85465f6a51885c32274652e0aca48\"",
+      "etag": null,
       "fingerprint": "283969a744741affc9023ac863ccf86f1d543c226f835b92085b8ad84dce393f",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -1644,17 +1644,17 @@
         "CRDA.L"
       ],
       "etag": null,
-      "fingerprint": "9827cdafab9523243270225f9597a6139cd4baf9cd5137706710daf485e403b4",
+      "fingerprint": "af00337e870c422283e7bd0a26b8bc4e9816060b0826064233dc03dad95e0d96",
       "last_modified": null,
-      "last_observed_change_at": "2026-11-29T13:28:21Z",
+      "last_observed_change_at": "2026-11-30T15:34:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SY1.DE",
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 146,
+        "link_count": 147,
         "selected_link_count": 34,
-        "visible_text_chars": 6811
+        "visible_text_chars": 6835
       },
       "url": "https://www.symrise.com/investors/financial-results/"
     },
@@ -1662,9 +1662,9 @@
       "dependent_targets": [
         "WKL"
       ],
-      "etag": "\"1795148472\"",
+      "etag": "\"1795061818\"",
       "fingerprint": "8dd94d7f73b27034bfac82cdfbd9b1f3f9d9bbc80a27775d729aeae9f16994b0",
-      "last_modified": "Fri, 20 Nov 2026 04:21:12 GMT",
+      "last_modified": "Thu, 19 Nov 2026 04:16:58 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "TRI.TO",
@@ -1681,7 +1681,7 @@
       "dependent_targets": [
         "MOD"
       ],
-      "etag": "\"fbcdbd3fde9e5c6b9f58921fcec6b628\"",
+      "etag": "\"b3c525ba191231bc7d1521f2d9ff5e33\"",
       "fingerprint": "18fc654f6b6cfb10bdb9858482b39c5de777cf953ce3ba01460b010cf3db93ef",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1719,7 +1719,7 @@
       "dependent_targets": [
         "WKL"
       ],
-      "etag": "\"991d94b24fb9e52b4061a3e63f78e7de\"",
+      "etag": "\"bc6ec02231f5a0ef8ed3923adb0762a6\"",
       "fingerprint": "b31e5659ab1c342c9fa978290a0a82473fa79240bff02efaad43663d1a6d2ddb",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1738,7 +1738,7 @@
       "dependent_targets": [
         "MOD"
       ],
-      "etag": "\"da1ab38c7ad75b9fddce83c6007c052c\"",
+      "etag": "\"74dbb43df1b20443721a5e86fd6dffb4\"",
       "fingerprint": "b6cfe2eee8651cc44e1f04488372d96924137ed8042e64d6b56635e6615c2011",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1757,7 +1757,7 @@
       "dependent_targets": [
         "WSM"
       ],
-      "etag": null,
+      "etag": "\"26700bb42050200ee3471354462de721\"",
       "fingerprint": "22846e4f1b2d89669c8cb4ca2422c23c510bcf56810fc6c36f5dcc346971dab4",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1766,9 +1766,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 54,
+        "link_count": 53,
         "selected_link_count": 5,
-        "visible_text_chars": 2405
+        "visible_text_chars": 2399
       },
       "url": "https://investor.wayfair.com/"
     },
@@ -1833,9 +1833,9 @@
       "dependent_targets": [
         "EMN"
       ],
-      "etag": "\"1795485970\"",
+      "etag": "\"1795953241\"",
       "fingerprint": "2b4120ceee082ada0d24b3b6f9195c2dbd116fdf560da09cc6aa2a009d4bf981",
-      "last_modified": "Tue, 24 Nov 2026 02:06:10 GMT",
+      "last_modified": "Sun, 29 Nov 2026 11:54:01 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "WLK",
@@ -1852,18 +1852,18 @@
       "dependent_targets": [
         "ASR"
       ],
-      "etag": "\"fh26uruf2d8qdm\"",
-      "fingerprint": "8fe1fa27b96f33f31c38f149b178bde622bfcae49f1d1b5181c79dac19fd6754",
+      "etag": null,
+      "fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
       "last_modified": null,
-      "last_observed_change_at": "2026-11-25T14:29:11Z",
+      "last_observed_change_at": "2026-11-30T15:34:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ZURN.SW",
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 167,
-        "selected_link_count": 27,
-        "visible_text_chars": 4094
+        "link_count": 0,
+        "selected_link_count": 0,
+        "visible_text_chars": 0
       },
       "url": "https://www.zurich.com/investor-relations/results-and-reports"
     }
