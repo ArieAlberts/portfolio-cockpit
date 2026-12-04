@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-04T05:17:32Z",
+  "event_id": "13863475884e1ec82a50",
+  "execution_effect": "NONE",
+  "new_fingerprint": "f9d42ecf1c6e9aa3faf13f4c073fa16996f1643acdf16eb3fc6fa6aff09f1b45",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 41,
+    "selected_link_count": 11,
+    "visible_text_chars": 1861
+  },
+  "old_fingerprint": "e19155de793bb7b1ebcd2dad2a91a501108581eb9817db91f374d093859ef881",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 40,
+    "selected_link_count": 10,
+    "visible_text_chars": 1812
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_results",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "DKS",
+  "url": "https://investors.dicks.com/overview/"
+}

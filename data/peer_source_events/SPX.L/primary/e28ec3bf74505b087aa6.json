@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "ROR.L"
+  ],
+  "detected_at": "2026-12-04T05:17:45Z",
+  "event_id": "e28ec3bf74505b087aa6",
+  "execution_effect": "NONE",
+  "new_fingerprint": "27f2f51b933b456dbcb32f91c2f3a32d71b355460d2010f3e69c90428450bf31",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 10,
+    "selected_link_count": 1,
+    "visible_text_chars": 254
+  },
+  "old_fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 0,
+    "selected_link_count": 0,
+    "visible_text_chars": 775576
+  },
+  "peer_ticker": "SPX.L",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "http://www.rns-pdf.londonstockexchange.com/rns/0289Q_1-2026-8-10.pdf"
+}

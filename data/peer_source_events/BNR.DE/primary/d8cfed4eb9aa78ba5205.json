@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "IMCD"
+  ],
+  "detected_at": "2026-12-04T05:17:45Z",
+  "event_id": "d8cfed4eb9aa78ba5205",
+  "execution_effect": "NONE",
+  "new_fingerprint": "4cb3497558b98bab9491dd7eb9fa2ff3cb0f43b7c4be97150a0ad04b98d5eccf",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 39,
+    "selected_link_count": 16,
+    "visible_text_chars": 1710
+  },
+  "old_fingerprint": "19c8383c71ae935f11dce8b133800c353b314065781150955306f22af7abc2d2",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 39,
+    "selected_link_count": 16,
+    "visible_text_chars": 1710
+  },
+  "peer_ticker": "BNR.DE",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://corporate.brenntag.com/en/investor-relations/publications-and-events/financial-publications/"
+}
