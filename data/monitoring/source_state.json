@@ -82,7 +82,7 @@
       "url": "https://www.croda.com/en-gb/investors/results-presentations-and-reports"
     },
     "DKS:official_results": {
-      "etag": "\"c93b6216c983af0c6a9bcb9556845661\"",
+      "etag": "\"6424818f4a22e86a25dd4b91b1549cc2\"",
       "fingerprint": "f9d42ecf1c6e9aa3faf13f4c073fa16996f1643acdf16eb3fc6fa6aff09f1b45",
       "last_modified": null,
       "last_observed_change_at": "2026-12-04T05:17:32Z",
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"97ca4be5397de92f8beb78f594c4ab3e\"",
+      "etag": "\"aa7ce6a846dd12a20431fc8b1d6dc3c0\"",
       "fingerprint": "344d1f2462e2f2f9fd5eaf60f95e4a5337374e0eadf936b0d76c3f70714c22e0",
       "last_modified": null,
       "last_observed_change_at": "2026-10-31T10:26:05Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"08e6f1936bd64c1f2b29252466e2ef1c\"",
+      "etag": null,
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -138,9 +138,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 61,
+        "link_count": 62,
         "selected_link_count": 6,
-        "visible_text_chars": 3618
+        "visible_text_chars": 3609
       },
       "ticker": "ESI",
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
@@ -194,7 +194,7 @@
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"72f2d0ff49b2c04a3186a9204a9f71cb\"",
+      "etag": "\"f3aa40a378f5c3604bb19f7eeed12d46\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -226,7 +226,7 @@
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": "\"c72c08b25f00a650bbc0e6e9cba782f9\"",
+      "etag": "\"8ae21c3d6dd81c68258789db9503bc85\"",
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -274,7 +274,7 @@
       "url": "https://powellindustriesinc.gcs-web.com/"
     },
     "ROR.L:reporting_centre": {
-      "etag": "W/\"17567ssqb2q641y\"",
+      "etag": "W/\"rblozu55d7641y\"",
       "fingerprint": "50270e228d7a6dd3289591e371aa9fb2de972918fddba343ab2ccfd1bff35ad2",
       "last_modified": null,
       "last_observed_change_at": "2026-11-18T13:08:37Z",
@@ -338,9 +338,9 @@
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1796349841\"",
+      "etag": "\"1796452442\"",
       "fingerprint": "548eb0e389a99b1d7721a8a05fbef89a110a110ae04cec56882890c4fdf935a4",
-      "last_modified": "Fri, 04 Dec 2026 02:04:01 GMT",
+      "last_modified": "Sat, 05 Dec 2026 06:34:02 GMT",
       "last_observed_change_at": "2026-12-03T03:54:20Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
@@ -354,7 +354,7 @@
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": "\"cf1701bc9c12efec43edafa413c7f4dd\"",
+      "etag": "\"17da54047785bf54dd50500328c44c73\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
