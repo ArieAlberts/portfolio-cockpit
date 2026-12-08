@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-08T15:34:15Z",
+  "event_id": "2c80c71bd1f441cefe79",
+  "execution_effect": "NONE",
+  "new_fingerprint": "94c9075e9a4c2ae4b632f710fbaca085ad4be32670dbaed51526a50033c870ce",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 58,
+    "selected_link_count": 14,
+    "visible_text_chars": 4352
+  },
+  "old_fingerprint": "0babf07b8c7d5742560e1028ea1ccbb748979e5f669aad647363e059b6af895c",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 45,
+    "selected_link_count": 5,
+    "visible_text_chars": 2133
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_press_releases",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "ASR",
+  "url": "https://asrnl.com/news-and-press/press-releases"
+}
