@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": null,
+      "etag": "\"e796cd0161a947db2338c5ec65f1597c\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -82,7 +82,7 @@
       "url": "https://www.croda.com/en-gb/investors/results-presentations-and-reports"
     },
     "DKS:official_results": {
-      "etag": "\"2b4307a0e02eff403468eb455dc99434\"",
+      "etag": "\"a62d3ef52c12665e33a8a63149e1cfed\"",
       "fingerprint": "f9d42ecf1c6e9aa3faf13f4c073fa16996f1643acdf16eb3fc6fa6aff09f1b45",
       "last_modified": null,
       "last_observed_change_at": "2026-12-04T05:17:32Z",
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"b74a28d9a8ff4ee7c61672e3a507684f\"",
+      "etag": "\"0311fa32bb8edb8709e04807565978a7\"",
       "fingerprint": "344d1f2462e2f2f9fd5eaf60f95e4a5337374e0eadf936b0d76c3f70714c22e0",
       "last_modified": null,
       "last_observed_change_at": "2026-10-31T10:26:05Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"4f4977008177ff24c67803400de0d7b8\"",
+      "etag": "\"0afffe5bd62b5730ebbd45b2b60cd66e\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -146,7 +146,7 @@
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
     },
     "FUL:official_results": {
-      "etag": "\"bec0474999f07633f0599538215cae3c\"",
+      "etag": "\"0af15d99964343cf28be1aba1288600f\"",
       "fingerprint": "efb107c117ecac3d55592c9fce6955d5e5ca72a50b5bd8b35d0636f97c2467f8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -194,7 +194,7 @@
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"e26eced8daadca4654454055c90fd22c\"",
+      "etag": "\"8aa3397963fe8e31813646d529d547dc\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -226,7 +226,7 @@
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": "\"85df68c0cff058b7b12e91cf51d86033\"",
+      "etag": null,
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -234,9 +234,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 32,
+        "link_count": 33,
         "selected_link_count": 2,
-        "visible_text_chars": 3822
+        "visible_text_chars": 3821
       },
       "ticker": "OKLO",
       "url": "https://investor.oklo.com/overview/default.aspx"
@@ -322,7 +322,7 @@
       "url": "https://investors.transmedics.com/news-releases/"
     },
     "TXRH:official_results": {
-      "etag": null,
+      "etag": "\"b7ea5708de1a69eceb28c9cd42268ec1\"",
       "fingerprint": "b1c70e85ef76889531b85bfaa1ee9b6c46a22cb481b11fe66f0e46aed88b2211",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -330,17 +330,17 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 30,
+        "link_count": 29,
         "selected_link_count": 5,
-        "visible_text_chars": 1458
+        "visible_text_chars": 1470
       },
       "ticker": "TXRH",
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1796744044\"",
+      "etag": "\"1796838677\"",
       "fingerprint": "548eb0e389a99b1d7721a8a05fbef89a110a110ae04cec56882890c4fdf935a4",
-      "last_modified": "Tue, 08 Dec 2026 15:34:04 GMT",
+      "last_modified": "Wed, 09 Dec 2026 17:51:17 GMT",
       "last_observed_change_at": "2026-12-03T03:54:20Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
@@ -354,7 +354,7 @@
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": "\"fd4cef817e50f4faadef6868aedec87a\"",
+      "etag": "\"ac87c05a300952ae096e349522153525\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",

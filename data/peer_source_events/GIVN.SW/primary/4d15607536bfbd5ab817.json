@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "CRDA.L"
+  ],
+  "detected_at": "2026-12-09T17:58:30Z",
+  "event_id": "4d15607536bfbd5ab817",
+  "execution_effect": "NONE",
+  "new_fingerprint": "70ddb78f9e7b06bfc7571913cc2cd9dc9fa2aeac44c2509fddf648497a6ea69f",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 217,
+    "selected_link_count": 24,
+    "visible_text_chars": 11272
+  },
+  "old_fingerprint": "e5813d4428f0719f388291408443deacd832434a44f55997343801502046f191",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 217,
+    "selected_link_count": 25,
+    "visible_text_chars": 11232
+  },
+  "peer_ticker": "GIVN.SW",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.givaudan.com/investors"
+}

@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "CRDA.L"
+  ],
+  "detected_at": "2026-12-09T17:58:30Z",
+  "event_id": "db64577d7e4576b6305b",
+  "execution_effect": "NONE",
+  "new_fingerprint": "e183ad1c633f714568f8093bf5992c857670dfdbdbc64e642c2a401411ce5d16",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 225,
+    "selected_link_count": 16,
+    "visible_text_chars": 13654
+  },
+  "old_fingerprint": "b0e446d3d2e5e0f417361082477f6bd38e7328c8b59e54f5c95fdc23edcccce1",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 225,
+    "selected_link_count": 16,
+    "visible_text_chars": 13661
+  },
+  "peer_ticker": "DSFIR.AS",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.dsm-firmenich.com/en/investors.html"
+}

@@ -1,0 +1,30 @@
+{
+  "dependent_targets": [
+    "EMN",
+    "ESI"
+  ],
+  "detected_at": "2026-12-09T17:58:30Z",
+  "event_id": "410dc660367e34b98be1",
+  "execution_effect": "NONE",
+  "new_fingerprint": "7e7cacb278f60702a99794bf74c6263d4be5255ed1b2668bca7158a58e50ee62",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 28,
+    "selected_link_count": 4,
+    "visible_text_chars": 1338
+  },
+  "old_fingerprint": "d951837de0853e0af1081c79de3cabea2f933cade75347921c80e536033e3a94",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 38,
+    "selected_link_count": 4,
+    "visible_text_chars": 49248
+  },
+  "peer_ticker": "DD",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.investors.dupont.com/news-and-media/press-release-details/2026/DuPont-Reports-Second-Quarter-2026-Results/default.aspx"
+}
