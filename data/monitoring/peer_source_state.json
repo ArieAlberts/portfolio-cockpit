@@ -24,7 +24,7 @@
       "dependent_targets": [
         "MSM"
       ],
-      "etag": "\"0576099feaeab180678b476dc8f4f52d\"",
+      "etag": null,
       "fingerprint": "fa22b754ead98d13bcbe3dedcac0bb33c118a65cb5c1cdc0a518af97366de11a",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -33,7 +33,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 30,
         "selected_link_count": 6,
         "visible_text_chars": 4702
       },
@@ -64,7 +64,7 @@
       ],
       "etag": null,
       "fingerprint": "83744010bafb7846379d2ae685d7ca53f747ecdc65a6fc32fb1d340b7395f65c",
-      "last_modified": "Sun, 06 Dec 2026 13:57:37 GMT",
+      "last_modified": "Wed, 09 Dec 2026 19:51:59 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ARHS",
@@ -83,16 +83,16 @@
       ],
       "etag": null,
       "fingerprint": "9fdc1418e0660f9be6d772637bc8053ec8d5ee133921b5c22b5e4d186fff8992",
-      "last_modified": "Wed, 09 Dec 2026 17:31:34 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:46:44 GMT",
       "last_observed_change_at": "2026-11-10T12:42:55Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ARK.PA",
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 306,
+        "link_count": 305,
         "selected_link_count": 166,
-        "visible_text_chars": 7503
+        "visible_text_chars": 7485
       },
       "url": "https://www.arkema.com/global/en/investor-relations/financials/financial-results/"
     },
@@ -170,7 +170,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 132,
         "selected_link_count": 28,
-        "visible_text_chars": 7665
+        "visible_text_chars": 7666
       },
       "url": "https://www.aviva.com/investors/strategy-and-performance-overview/results-presentations-reports/"
     },
@@ -208,7 +208,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 0,
         "selected_link_count": 0,
-        "visible_text_chars": 1566
+        "visible_text_chars": 1567
       },
       "url": "https://www.big5sportinggoods.com/store/company/investorRelations"
     },
@@ -292,7 +292,7 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": "\"0dc09d5b89f8c9310dd291e1b8043a75\"",
+      "etag": "\"c5fda8852ce33ad7f09fc1d59e722dad\"",
       "fingerprint": "09e4d9129f3d7ac9a9689d7336bde313ff655fe5fe161c87eb15cb0701826697",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -313,7 +313,7 @@
       ],
       "etag": null,
       "fingerprint": "dc3b8e43d115ac937517867730fccd677a084787e7c6cb682eac962b33b53d7a",
-      "last_modified": "Wed, 09 Dec 2026 17:58:43 GMT",
+      "last_modified": "Thu, 10 Dec 2026 18:17:15 GMT",
       "last_observed_change_at": "2026-11-18T13:08:56Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "CARR",
@@ -322,7 +322,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 176,
         "selected_link_count": 3,
-        "visible_text_chars": 40408
+        "visible_text_chars": 40393
       },
       "url": "https://www.carrier.com/us/en/news/carrierreports-second-quarter-2026-results/"
     },
@@ -330,9 +330,9 @@
       "dependent_targets": [
         "LEU"
       ],
-      "etag": "W/\"1796838605\"",
+      "etag": "W/\"1796930430\"",
       "fingerprint": "4a5ba33ec051aa231ad5f0771acfefefd702ae43a6fa1445eee9153d78ab169d",
-      "last_modified": "Wed, 09 Dec 2026 17:50:05 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:20:30 GMT",
       "last_observed_change_at": "2026-11-06T12:10:51Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "CCJ",
@@ -387,7 +387,7 @@
       "dependent_targets": [
         "MSM"
       ],
-      "etag": "\"a02e7b0483314ba7625dfa4262502695\"",
+      "etag": null,
       "fingerprint": "d64169d57d51f0a42f2bc89c76cbfc3fcb8b3648c845a1eab3fe38ad5fbb8a5c",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -396,7 +396,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 24,
+        "link_count": 25,
         "selected_link_count": 5,
         "visible_text_chars": 5521
       },
@@ -406,7 +406,7 @@
       "dependent_targets": [
         "ROR.L"
       ],
-      "etag": "\"c8aecf1576056bb91b2e14b332e7760e\"",
+      "etag": "\"50eac9ac2f024fe3efec7c4426b6eec7\"",
       "fingerprint": "2d87c3f10d908f82423a30a87d63fd7dce2400b4cd240d8a1a079c10f9a511df",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -494,7 +494,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 126,
         "selected_link_count": 6,
-        "visible_text_chars": 12499
+        "visible_text_chars": 12515
       },
       "url": "https://www.dksh.com/in-en/home/media/news/corrigendum-dksh-delivers-another-solid-operating-performance-strong-cash-flow-generation-and-higher-eps-in-h1-2026"
     },
@@ -540,9 +540,9 @@
       "dependent_targets": [
         "CRDA.L"
       ],
-      "etag": "\"689ab-66236e97b063e-gzip\"",
+      "etag": "W/\"689ab-6624ca9539bdc-gzip\"",
       "fingerprint": "e183ad1c633f714568f8093bf5992c857670dfdbdbc64e642c2a401411ce5d16",
-      "last_modified": "Wed, 09 Dec 2026 17:37:25 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:34:18 GMT",
       "last_observed_change_at": "2026-12-09T17:58:30Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "DSFIR.AS",
@@ -559,7 +559,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"ab0389796e73fd7720b778e62e44e790\"",
+      "etag": "\"997fcecf4d6d0f92d7f68a62dd6e14d2\"",
       "fingerprint": "40fe6837388d97256934fce775b7a1189cd738f1ce28867c66ca5635f4456487",
       "last_modified": null,
       "last_observed_change_at": "2026-10-30T10:54:23Z",
@@ -578,7 +578,7 @@
       "dependent_targets": [
         "TXRH"
       ],
-      "etag": "\"1cfbd7d72d60ad4b6d2bc7c54677d5b5\"",
+      "etag": "\"3c3bb4e8f4acd6ed3fb67d596d1b7abe\"",
       "fingerprint": "d377b0e4c729f72a4bd0bba3fe623e0d99829fc5a8515e60b2d2a21feb41d3de",
       "last_modified": null,
       "last_observed_change_at": "2026-10-29T10:56:21Z",
@@ -616,7 +616,7 @@
       "dependent_targets": [
         "CAP.PA"
       ],
-      "etag": "\"fd55875e85a155456c1498b220d794a0\"",
+      "etag": "\"87d2d1e90a2e80d9aad3d4767ac585ee\"",
       "fingerprint": "6f3cc05ab04f0e2222d36084050ebe11f1135f2c6e6331ba5765e1ce64335a5d",
       "last_modified": null,
       "last_observed_change_at": "2026-11-21T12:44:07Z",
@@ -635,7 +635,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"e26e0aa68d3f8d18a7bd982f6f4b8a30\"",
+      "etag": "\"4621b4a80a1bd5e09e7fa4d6cf241ab1\"",
       "fingerprint": "b65c1b3b53c0fe71ccd7ac6b167bd69ff15f7aeca45d9481221e67470f292da6",
       "last_modified": null,
       "last_observed_change_at": "2026-11-04T12:13:50Z",
@@ -703,7 +703,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 40,
         "selected_link_count": 9,
-        "visible_text_chars": 2796
+        "visible_text_chars": 2632
       },
       "url": "https://investor.fastenal.com/"
     },
@@ -770,7 +770,7 @@
       ],
       "etag": null,
       "fingerprint": "a7be7617c4da36d17f9d7cfcaed622b543abfcb800e1f8fb98b11d044a5abdad",
-      "last_modified": "Wed, 09 Dec 2026 17:50:16 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:47:11 GMT",
       "last_observed_change_at": "2026-11-17T13:31:50Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "G.MI",
@@ -787,9 +787,9 @@
       "dependent_targets": [
         "CAP.PA"
       ],
-      "etag": "\"1796838998\"",
+      "etag": "\"1796930480\"",
       "fingerprint": "273d7a30b70880689aaabd432f53caf734e013de127e9016d475953e9cf8c13f",
-      "last_modified": "Wed, 09 Dec 2026 17:56:38 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:21:20 GMT",
       "last_observed_change_at": "2026-11-14T11:33:33Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "GIB.A.TO",
@@ -806,9 +806,9 @@
       "dependent_targets": [
         "CRDA.L"
       ],
-      "etag": "W/\"1796806069-gzip\"",
+      "etag": "W/\"1796841447-gzip\"",
       "fingerprint": "70ddb78f9e7b06bfc7571913cc2cd9dc9fa2aeac44c2509fddf648497a6ea69f",
-      "last_modified": "Wed, 09 Dec 2026 08:47:49 GMT",
+      "last_modified": "Wed, 09 Dec 2026 18:37:27 GMT",
       "last_observed_change_at": "2026-12-09T17:58:30Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "GIVN.SW",
@@ -817,7 +817,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 217,
         "selected_link_count": 24,
-        "visible_text_chars": 11272
+        "visible_text_chars": 11354
       },
       "url": "https://www.givaudan.com/investors"
     },
@@ -844,7 +844,7 @@
       "dependent_targets": [
         "MSM"
       ],
-      "etag": "\"abada96dd01ceb67445d5deceb4160a6\"",
+      "etag": "\"6a94f7008b7a91a5f82502daea4c0da3\"",
       "fingerprint": "b0702f84bf0cd409a8091f511dcab1a8b23218142a846b8b695d95a58686adc8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -855,7 +855,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 24,
         "selected_link_count": 3,
-        "visible_text_chars": 3346
+        "visible_text_chars": 3344
       },
       "url": "https://invest.grainger.com/"
     },
@@ -863,7 +863,7 @@
       "dependent_targets": [
         "ERO"
       ],
-      "etag": "\"80617696041568f4c8d6c251d41fb010\"",
+      "etag": "\"3bb09875937fa8267ef007fb70598d9d\"",
       "fingerprint": "65170d1589f5b9b75030caf62268d79700c9708e9dcbff77e3f5c18cbfd378dd",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -882,7 +882,7 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": "W/\"-556501061\"",
+      "etag": "W/\"-1466137253\"",
       "fingerprint": "e6894ed486dfe25ba360bd53c0a8faf0963893244d1b052caac8360e06dfc421",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -912,7 +912,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 168,
         "selected_link_count": 31,
-        "visible_text_chars": 12236
+        "visible_text_chars": 12217
       },
       "url": "https://www.henkel.com/investors-and-analysts"
     },
@@ -959,9 +959,9 @@
         "EMN"
       ],
       "etag": null,
-      "fingerprint": "50ebf2bff4df58bca1caa25e7ac191a3c34ef4419ce8b7f4b82e14fa0c424a2e",
+      "fingerprint": "407742268b369eed71ebf8377f970ba89e3eda1ed5a1f2c96c348e9b88062dcc",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-05T13:26:04Z",
+      "last_observed_change_at": "2026-12-10T19:46:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "HUN",
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
@@ -996,7 +996,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"317a929c3258b3cd2fdaa239df73f767\"",
+      "etag": null,
       "fingerprint": "e6f61ac6865bd378f69c6d599bcddb49d6605ce56f9d09b753b025f4a1ef852f",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -1005,9 +1005,9 @@
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 52,
+        "link_count": 53,
         "selected_link_count": 6,
-        "visible_text_chars": 3904
+        "visible_text_chars": 3902
       },
       "url": "https://investors.inspiresleep.com/overview/"
     },
@@ -1015,7 +1015,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"74bbc041f4158827fa0154e03622240d\"",
+      "etag": "\"22ec169b581c2f75de5eaf50f91e3023\"",
       "fingerprint": "04f3383633135b57577327d6cb6a39031b46aafb446c7b6684c93429c08b2736",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1055,7 +1055,7 @@
       ],
       "etag": null,
       "fingerprint": "3f14bc0755c18ba43fe75ec2a910f43cfd5d5199b5cca00ee36337a5b43039fa",
-      "last_modified": "Wed, 09 Dec 2026 17:18:48 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:47:24 GMT",
       "last_observed_change_at": "2026-11-19T13:18:48Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "JD.L",
@@ -1091,7 +1091,7 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": "\"daa0901db9df363b080386370013f74d\"",
+      "etag": "\"848fd132dcc037eb2dfb8d3754a4a4d6\"",
       "fingerprint": "5b66cd801e2b0bf01c9c219f37a842225ccd1db78cb119fbc1bd8679df417df7",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1129,7 +1129,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"19af2cff32b8793b2bda7a8b80f95927\"",
+      "etag": "\"4544c62c0a4627ffc8ba5c3c2f190a3d\"",
       "fingerprint": "5f08d5baf39aa599333b02b115c1cf8c21dc09734e1c161bc7ed655402dbf476",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1168,9 +1168,9 @@
         "OKLO"
       ],
       "etag": null,
-      "fingerprint": "72c99500a2210a1c2fcb82f79f320e3f700302adc0de4d946b7587afb410c0b3",
+      "fingerprint": "fd97ff589fbb8224b46359d88a05ab5fdaed80d0d198766aa590c741d461c7e1",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-08T15:34:38Z",
+      "last_observed_change_at": "2026-12-10T19:46:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "LTBR",
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
@@ -1187,9 +1187,9 @@
         "ERO"
       ],
       "etag": null,
-      "fingerprint": "d112b662eaad4f1dd20008549869d5e9833c82b14e96f8e1114c62140afe181d",
+      "fingerprint": "b78d5d329b0a717012e91b79dde384bee3e8558b383836cefde3b42ff32b0d54",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-09T17:58:30Z",
+      "last_observed_change_at": "2026-12-10T19:46:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "LUN.TO",
       "source_quality": "HIGH",
@@ -1243,7 +1243,7 @@
       "dependent_targets": [
         "WKL"
       ],
-      "etag": null,
+      "etag": "\"828e43a15808370b492b6431b1f07ca1\"",
       "fingerprint": "80328222e7601fd1287638ac6b53266096e9c7517605365bd50f82e75ee6d74b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-22T09:27:35Z",
@@ -1252,9 +1252,9 @@
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 49,
+        "link_count": 48,
         "selected_link_count": 5,
-        "visible_text_chars": 3086
+        "visible_text_chars": 3082
       },
       "url": "https://ir.moodys.com/investor-relations/"
     },
@@ -1358,7 +1358,7 @@
       "dependent_targets": [
         "TMDX"
       ],
-      "etag": "\"a9a79aa892825cdd9871f591a06cbd60\"",
+      "etag": null,
       "fingerprint": "80e0cb0d5f7c6189fd13320b747ba7ada148791bb680aa619bead5f6f8910b09",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1367,9 +1367,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 37,
+        "link_count": 38,
         "selected_link_count": 4,
-        "visible_text_chars": 25873
+        "visible_text_chars": 25874
       },
       "url": "https://investors.insulet.com/news/news-details/2026/Insulet-Reports-Second-Quarter-2026-Results/default.aspx"
     },
@@ -1415,7 +1415,7 @@
       "dependent_targets": [
         "PLMR"
       ],
-      "etag": "\"0495d81490dc2306cc541723580e189a\"",
+      "etag": "\"ffbdfef39aad410262cdee606d161a3f\"",
       "fingerprint": "d33170578208f54eeada5c1ef7ac8311ac84d77036f3b73c814338b82b42fbf4",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1453,7 +1453,7 @@
       "dependent_targets": [
         "POWL"
       ],
-      "etag": "\"cf2c560eb6c7e2a7e34ad92244982b49\"",
+      "etag": "\"6cb5fb40032a00372490f614c8a39324\"",
       "fingerprint": "da59da4cee71fd7cce92c28a5b490edc68d93711cd49545d5c26209ba0ef0379",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1472,7 +1472,7 @@
       "dependent_targets": [
         "ASR"
       ],
-      "etag": "\"524115449\"",
+      "etag": "\"-399504033\"",
       "fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1502,7 +1502,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 85,
         "selected_link_count": 28,
-        "visible_text_chars": 6103
+        "visible_text_chars": 6106
       },
       "url": "https://sabreplc.co.uk/investors/results-reports-and-presentations/"
     },
@@ -1512,7 +1512,7 @@
       ],
       "etag": null,
       "fingerprint": "3004330d48014557b2ab2b3c48bfae01a8de4de31fc6defa03096b9062408100",
-      "last_modified": "Wed, 09 Dec 2026 17:22:57 GMT",
+      "last_modified": "Thu, 10 Dec 2026 19:47:42 GMT",
       "last_observed_change_at": "2026-10-23T09:24:05Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SIKA.SW",
@@ -1550,7 +1550,7 @@
       ],
       "etag": null,
       "fingerprint": "250acb2ddccba79ec1ac6a9b86a575c63c2f6677a400f22c17cbbf6bc004e07b",
-      "last_modified": "Tue, 01 Dec 2026 19:22:16 GMT",
+      "last_modified": "Thu, 10 Dec 2026 04:19:46 GMT",
       "last_observed_change_at": "2026-10-06T11:39:04Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SMR",
@@ -1586,7 +1586,7 @@
       "dependent_targets": [
         "WKL"
       ],
-      "etag": null,
+      "etag": "\"6359cd0c7a4f62c1029151ef28abd14d\"",
       "fingerprint": "283969a744741affc9023ac863ccf86f1d543c226f835b92085b8ad84dce393f",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:51:04Z",
@@ -1624,7 +1624,7 @@
       "dependent_targets": [
         "SNA"
       ],
-      "etag": "\"b18ab0ef3150ed9fb9adc3c5b82ef56b\"",
+      "etag": "\"465db7a17be16a5029e11348615d914a\"",
       "fingerprint": "3856def95874e14e82dbf927690683b16addf4c7db6fb29b6d3c206dd8d25106",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1644,9 +1644,9 @@
         "CRDA.L"
       ],
       "etag": null,
-      "fingerprint": "f3e7c4f576979272169a4aab2f1c51a631c41fc04760750142437e5748123a90",
+      "fingerprint": "14f463bd0a1eb0a2be50b1501ebbbf52c0e32146e2c16fb471a91e662a0424f8",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-09T17:58:30Z",
+      "last_observed_change_at": "2026-12-10T19:46:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "SY1.DE",
       "source_quality": "HIGH",
@@ -1681,7 +1681,7 @@
       "dependent_targets": [
         "MOD"
       ],
-      "etag": "\"68d73675e0018fdbfc4a71537f8507ca\"",
+      "etag": null,
       "fingerprint": "18fc654f6b6cfb10bdb9858482b39c5de777cf953ce3ba01460b010cf3db93ef",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1690,7 +1690,7 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 54,
+        "link_count": 55,
         "selected_link_count": 8,
         "visible_text_chars": 3373
       },
@@ -1738,7 +1738,7 @@
       "dependent_targets": [
         "MOD"
       ],
-      "etag": null,
+      "etag": "\"2a1913268902ae4ad4538953e26580f8\"",
       "fingerprint": "b6cfe2eee8651cc44e1f04488372d96924137ed8042e64d6b56635e6615c2011",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1747,9 +1747,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 242,
+        "link_count": 241,
         "selected_link_count": 19,
-        "visible_text_chars": 9508
+        "visible_text_chars": 9504
       },
       "url": "https://investors.vertiv.com/"
     },
@@ -1757,7 +1757,7 @@
       "dependent_targets": [
         "WSM"
       ],
-      "etag": "\"b492b60c36db433de86e816fe9a53520\"",
+      "etag": null,
       "fingerprint": "22846e4f1b2d89669c8cb4ca2422c23c510bcf56810fc6c36f5dcc346971dab4",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:39:04Z",
@@ -1766,9 +1766,9 @@
       "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 53,
+        "link_count": 54,
         "selected_link_count": 5,
-        "visible_text_chars": 2399
+        "visible_text_chars": 2405
       },
       "url": "https://investor.wayfair.com/"
     },
@@ -1852,18 +1852,18 @@
       "dependent_targets": [
         "ASR"
       ],
-      "etag": "\"fh26uruf2d8qdm\"",
-      "fingerprint": "8fe1fa27b96f33f31c38f149b178bde622bfcae49f1d1b5181c79dac19fd6754",
+      "etag": "\"xwq8f1m0vf9skt\"",
+      "fingerprint": "def196cd739d924af21be71dfeed9d111843af241bb4112cbad923761ca98487",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-05T13:26:04Z",
+      "last_observed_change_at": "2026-12-10T19:46:42Z",
       "mode": "HTML_PAGE",
       "peer_ticker": "ZURN.SW",
       "source_quality": "HIGH",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 167,
-        "selected_link_count": 27,
-        "visible_text_chars": 4094
+        "link_count": 36,
+        "selected_link_count": 11,
+        "visible_text_chars": 1326
       },
       "url": "https://www.zurich.com/investor-relations/results-and-reports"
     }
