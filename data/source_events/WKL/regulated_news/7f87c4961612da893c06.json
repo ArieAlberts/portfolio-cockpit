@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-12T19:43:40Z",
+  "event_id": "7f87c4961612da893c06",
+  "execution_effect": "NONE",
+  "new_fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 317,
+    "selected_link_count": 10,
+    "visible_text_chars": 10667
+  },
+  "old_fingerprint": "548eb0e389a99b1d7721a8a05fbef89a110a110ae04cec56882890c4fdf935a4",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 322,
+    "selected_link_count": 12,
+    "visible_text_chars": 12082
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "regulated_news",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "WKL",
+  "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
+}

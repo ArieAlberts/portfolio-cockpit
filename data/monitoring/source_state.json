@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"79bb6717a9559b633eb9734fef3ab163\"",
+      "etag": "\"639211fa44fda4265eeb5c42368d28f5\"",
       "fingerprint": "344d1f2462e2f2f9fd5eaf60f95e4a5337374e0eadf936b0d76c3f70714c22e0",
       "last_modified": null,
       "last_observed_change_at": "2026-10-31T10:26:05Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"15ed3ad6135076b7d711427351f9c5e7\"",
+      "etag": "\"23f6b20547aeb0d23141523e84668bff\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -146,7 +146,7 @@
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
     },
     "FUL:official_results": {
-      "etag": "\"fadf46429abcf85527b43503b9149bfd\"",
+      "etag": null,
       "fingerprint": "efb107c117ecac3d55592c9fce6955d5e5ca72a50b5bd8b35d0636f97c2467f8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -154,9 +154,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 72,
+        "link_count": 73,
         "selected_link_count": 5,
-        "visible_text_chars": 4122
+        "visible_text_chars": 4117
       },
       "ticker": "FUL",
       "url": "https://investors.hbfuller.com/"
@@ -194,7 +194,7 @@
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"08f98aa143d45260871cc6be4c99219b\"",
+      "etag": "\"86ab52f0a8275a851b4e64274c5c7f28\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -226,7 +226,7 @@
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": "\"55ed9c14c17942b00937fc4c0db8f463\"",
+      "etag": "\"e04db8e4a5d644f53a3cc7dbb809817f\"",
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -338,23 +338,23 @@
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1797013393\"",
-      "fingerprint": "548eb0e389a99b1d7721a8a05fbef89a110a110ae04cec56882890c4fdf935a4",
-      "last_modified": "Fri, 11 Dec 2026 18:23:13 GMT",
-      "last_observed_change_at": "2026-12-03T03:54:20Z",
+      "etag": "\"1797074050\"",
+      "fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
+      "last_modified": "Sat, 12 Dec 2026 11:14:10 GMT",
+      "last_observed_change_at": "2026-12-12T19:43:40Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 322,
-        "selected_link_count": 12,
-        "visible_text_chars": 12082
+        "link_count": 317,
+        "selected_link_count": 10,
+        "visible_text_chars": 10667
       },
       "ticker": "WKL",
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": "\"a659239e9c0d729483ac3dd94891a1d4\"",
+      "etag": "\"d9fec474e78401abd2d1aa1ae02ee7f0\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
