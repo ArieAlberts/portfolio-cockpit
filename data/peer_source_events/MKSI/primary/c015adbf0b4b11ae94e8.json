@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "ESI"
+  ],
+  "detected_at": "2026-12-14T20:59:24Z",
+  "event_id": "c015adbf0b4b11ae94e8",
+  "execution_effect": "NONE",
+  "new_fingerprint": "5ce36534c0a529beebd556b19e41ac8ff91d50d8e642d3af4b24e3721dfadb9c",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 121,
+    "selected_link_count": 21,
+    "visible_text_chars": 8695
+  },
+  "old_fingerprint": "fe852e77c9db12438135b769a6d929a551c38344c0fb956dddf99adfad8ce209",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 121,
+    "selected_link_count": 21,
+    "visible_text_chars": 8667
+  },
+  "peer_ticker": "MKSI",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://investor.mks.com/"
+}
