@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": "\"fa47eaccd6573f3e7c8296f0f89273de\"",
+      "etag": "\"0fea7bc14bfa2bda6b19c0f07d814fcc\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"0d9cc470032e86365512aa6935478916\"",
+      "etag": "\"2ca29ab4540ad382b085778295764628\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -338,9 +338,9 @@
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1797377795\"",
+      "etag": "\"1797434103\"",
       "fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
-      "last_modified": "Tue, 15 Dec 2026 23:36:35 GMT",
+      "last_modified": "Wed, 16 Dec 2026 15:15:03 GMT",
       "last_observed_change_at": "2026-12-12T19:43:40Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
@@ -354,7 +354,7 @@
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": null,
+      "etag": "\"045a0ee223df949ec758fee86cbb2de1\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -362,9 +362,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 28,
         "selected_link_count": 6,
-        "visible_text_chars": 971
+        "visible_text_chars": 980
       },
       "ticker": "WSM",
       "url": "https://ir.williams-sonomainc.com/investor-information/news-releases/"

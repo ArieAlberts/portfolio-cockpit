@@ -13,7 +13,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -46,9 +46,9 @@
         },
         "official_results": {
           "circuit_state": "CLOSED",
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-16T00:26:58Z",
+          "last_error_at": "2026-12-16T15:26:55Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         }
       },
@@ -72,7 +72,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": []
@@ -92,7 +92,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": []
@@ -112,7 +112,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": []
@@ -132,7 +132,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -161,7 +161,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -191,7 +191,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -220,7 +220,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -250,7 +250,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -279,7 +279,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": []
@@ -296,9 +296,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "CLOSED",
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-16T00:26:58Z",
+          "last_error_at": "2026-12-16T15:26:55Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -329,7 +329,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -359,7 +359,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -389,7 +389,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -415,9 +415,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "CLOSED",
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-16T00:26:58Z",
+          "last_error_at": "2026-12-16T15:26:55Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -445,9 +445,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "CLOSED",
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-16T00:26:58Z",
+          "last_error_at": "2026-12-16T15:26:55Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -478,7 +478,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": []
@@ -498,7 +498,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -525,9 +525,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "CLOSED",
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-16T00:26:58Z",
+          "last_error_at": "2026-12-16T15:26:55Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -558,7 +558,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -601,7 +601,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         }
       },
       "warnings": [
@@ -622,7 +622,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-16T00:26:58Z"
+          "last_success_at": "2026-12-16T15:26:55Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",

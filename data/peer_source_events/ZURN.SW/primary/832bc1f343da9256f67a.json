@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "ASR"
+  ],
+  "detected_at": "2026-12-16T15:27:14Z",
+  "event_id": "832bc1f343da9256f67a",
+  "execution_effect": "NONE",
+  "new_fingerprint": "def196cd739d924af21be71dfeed9d111843af241bb4112cbad923761ca98487",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 36,
+    "selected_link_count": 11,
+    "visible_text_chars": 1326
+  },
+  "old_fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 0,
+    "selected_link_count": 0,
+    "visible_text_chars": 0
+  },
+  "peer_ticker": "ZURN.SW",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.zurich.com/investor-relations/results-and-reports"
+}
