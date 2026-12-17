@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-17T11:00:32Z",
+  "event_id": "36f0d224ee2ef083c5c2",
+  "execution_effect": "NONE",
+  "new_fingerprint": "6cf39a74bfde8c7c685aa9fd1a0444388b143b80e6c95cb600d2afbe648d85b0",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 24,
+    "selected_link_count": 4,
+    "visible_text_chars": 1524
+  },
+  "old_fingerprint": "79f4c0b066f46eb463ee91bc9d99ce537e413707bdf654c0cd6b0e1e48c9f869",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 85,
+    "selected_link_count": 19,
+    "visible_text_chars": 2701
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_results",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "LEU",
+  "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
+}

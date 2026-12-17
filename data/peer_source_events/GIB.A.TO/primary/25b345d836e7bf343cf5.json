@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "CAP.PA"
+  ],
+  "detected_at": "2026-12-17T11:01:46Z",
+  "event_id": "25b345d836e7bf343cf5",
+  "execution_effect": "NONE",
+  "new_fingerprint": "0627ee90f6989b059f779ca97748900071d29a664e67b872ccc90d4c7ee29080",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 320,
+    "selected_link_count": 223,
+    "visible_text_chars": 17665
+  },
+  "old_fingerprint": "273d7a30b70880689aaabd432f53caf734e013de127e9016d475953e9cf8c13f",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 319,
+    "selected_link_count": 222,
+    "visible_text_chars": 17634
+  },
+  "peer_ticker": "GIB.A.TO",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.cgi.com/en/investors/financial-reports"
+}
