@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-18T10:37:02Z",
+  "event_id": "ab3c53095814c8b46fcf",
+  "execution_effect": "NONE",
+  "new_fingerprint": "238969b32e76137fc418c9ea6081288af03df48f684cb3aed1490bbfb13d21e8",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 55,
+    "selected_link_count": 17,
+    "visible_text_chars": 4446
+  },
+  "old_fingerprint": "344d1f2462e2f2f9fd5eaf60f95e4a5337374e0eadf936b0d76c3f70714c22e0",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 54,
+    "selected_link_count": 15,
+    "visible_text_chars": 4352
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_results",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "EMN",
+  "url": "https://investors.eastman.com/overview/"
+}
