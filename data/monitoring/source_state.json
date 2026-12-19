@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": null,
+      "etag": "\"a2eef84d84a32028886750ebbd95277b\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -42,9 +42,9 @@
       "source_id": "official_press_releases",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 58,
+        "link_count": 70,
         "selected_link_count": 14,
-        "visible_text_chars": 4352
+        "visible_text_chars": 4516
       },
       "ticker": "ASR",
       "url": "https://asrnl.com/news-and-press/press-releases"
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"58543e0e0954746f67a7d7f9cb98b5af\"",
+      "etag": null,
       "fingerprint": "238969b32e76137fc418c9ea6081288af03df48f684cb3aed1490bbfb13d21e8",
       "last_modified": null,
       "last_observed_change_at": "2026-12-18T10:37:02Z",
@@ -106,7 +106,7 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 55,
+        "link_count": 56,
         "selected_link_count": 17,
         "visible_text_chars": 4446
       },
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"989b6a97ba25ca75257a5201d8c92d5d\"",
+      "etag": "\"b24fd7ee080b51015d15b3fa3ba41243\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -146,7 +146,7 @@
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
     },
     "FUL:official_results": {
-      "etag": "\"5b4368ec5d74b9f28b0ba8ea184c8072\"",
+      "etag": "\"c59d28da575ea3450c853b18ffd416ee\"",
       "fingerprint": "efb107c117ecac3d55592c9fce6955d5e5ca72a50b5bd8b35d0636f97c2467f8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -178,7 +178,7 @@
       "url": "https://www.imcdgroup.com/investors/investor-news"
     },
     "LEU:official_results": {
-      "etag": null,
+      "etag": "\"c3c591a5767d496a57610f093832e854\"",
       "fingerprint": "6cf39a74bfde8c7c685aa9fd1a0444388b143b80e6c95cb600d2afbe648d85b0",
       "last_modified": null,
       "last_observed_change_at": "2026-12-17T11:00:32Z",
@@ -186,15 +186,15 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 24,
+        "link_count": 23,
         "selected_link_count": 4,
-        "visible_text_chars": 1524
+        "visible_text_chars": 1542
       },
       "ticker": "LEU",
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"0e86cf1131d2c53e9b5eae725f636367\"",
+      "etag": "\"e697ef579b98f81a887de808e2fdb91f\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -226,7 +226,7 @@
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": null,
+      "etag": "\"ff12b0e44bceefcdbfc7b7c7c188dc97\"",
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -234,9 +234,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 33,
+        "link_count": 32,
         "selected_link_count": 2,
-        "visible_text_chars": 3821
+        "visible_text_chars": 3822
       },
       "ticker": "OKLO",
       "url": "https://investor.oklo.com/overview/default.aspx"
@@ -274,7 +274,7 @@
       "url": "https://powellindustriesinc.gcs-web.com/"
     },
     "ROR.L:reporting_centre": {
-      "etag": "W/\"x7tab1ads9641y\"",
+      "etag": "W/\"10mw8wvkm6e641y\"",
       "fingerprint": "50270e228d7a6dd3289591e371aa9fb2de972918fddba343ab2ccfd1bff35ad2",
       "last_modified": null,
       "last_observed_change_at": "2026-11-18T13:08:37Z",
@@ -322,7 +322,7 @@
       "url": "https://investors.transmedics.com/news-releases/"
     },
     "TXRH:official_results": {
-      "etag": null,
+      "etag": "\"f74668cd9c155c609a1da8ef9dd686d4\"",
       "fingerprint": "b1c70e85ef76889531b85bfaa1ee9b6c46a22cb481b11fe66f0e46aed88b2211",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -330,17 +330,17 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 30,
+        "link_count": 29,
         "selected_link_count": 5,
-        "visible_text_chars": 1622
+        "visible_text_chars": 1634
       },
       "ticker": "TXRH",
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1797589949\"",
+      "etag": "\"1797667214\"",
       "fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
-      "last_modified": "Fri, 18 Dec 2026 10:32:29 GMT",
+      "last_modified": "Sat, 19 Dec 2026 08:00:14 GMT",
       "last_observed_change_at": "2026-12-12T19:43:40Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
@@ -348,13 +348,13 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 315,
         "selected_link_count": 10,
-        "visible_text_chars": 10549
+        "visible_text_chars": 10536
       },
       "ticker": "WKL",
       "url": "https://live.euronext.com/en/product/equities/NL0000395903-XAMS"
     },
     "WSM:official_results": {
-      "etag": "\"574bb7336cfcfeea904f76cd72226796\"",
+      "etag": "\"faaa2894f264cd7f671c4dc4a326aa0a\"",
       "fingerprint": "04ef56538b2f651e8e307744b291defae9b558a13ea0c8ffc563b0e441ffbf32",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
