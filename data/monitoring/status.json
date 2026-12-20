@@ -1,7 +1,7 @@
 {
   "companies": {
     "ABX": {
-      "baseline_age_days": 131,
+      "baseline_age_days": 132,
       "data_age_status": "CURRENT",
       "fundamental_status": "CURRENT",
       "last_event_path": null,
@@ -13,7 +13,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -28,7 +28,7 @@
       ]
     },
     "ADM.L": {
-      "baseline_age_days": 135,
+      "baseline_age_days": 136,
       "data_age_status": "CURRENT",
       "fundamental_status": "SOURCE_DEGRADED",
       "last_event_path": null,
@@ -46,9 +46,9 @@
         },
         "official_results": {
           "circuit_state": "OPEN",
-          "consecutive_failures": 5,
+          "consecutive_failures": 6,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-19T10:06:31Z",
+          "last_error_at": "2026-12-20T10:12:10Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         }
       },
@@ -58,7 +58,7 @@
       ]
     },
     "ASR": {
-      "baseline_age_days": 122,
+      "baseline_age_days": 123,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/ASR/official_press_releases/2c80c71bd1f441cefe79.json",
@@ -72,13 +72,13 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": []
     },
     "CAP.PA": {
-      "baseline_age_days": 142,
+      "baseline_age_days": 143,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/CAP.PA/official_publications/620f53629f097ebaf9bf.json",
@@ -92,13 +92,13 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": []
     },
     "CRDA.L": {
-      "baseline_age_days": 144,
+      "baseline_age_days": 145,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/CRDA.L/reports/0ee99e91df91cf87f4be.json",
@@ -112,13 +112,13 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": []
     },
     "DKS": {
-      "baseline_age_days": 116,
+      "baseline_age_days": 117,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/DKS/official_results/13863475884e1ec82a50.json",
@@ -132,7 +132,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -147,7 +147,7 @@
       ]
     },
     "EMN": {
-      "baseline_age_days": 142,
+      "baseline_age_days": 143,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/EMN/official_results/ab3c53095814c8b46fcf.json",
@@ -161,7 +161,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -177,7 +177,7 @@
       ]
     },
     "ERO": {
-      "baseline_age_days": 136,
+      "baseline_age_days": 137,
       "data_age_status": "STALE",
       "fundamental_status": "STALE_DATA",
       "last_event_path": null,
@@ -191,7 +191,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -207,7 +207,7 @@
       ]
     },
     "ESI": {
-      "baseline_age_days": 145,
+      "baseline_age_days": 146,
       "data_age_status": "STALE",
       "fundamental_status": "STALE_DATA",
       "last_event_path": null,
@@ -221,7 +221,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -237,7 +237,7 @@
       ]
     },
     "FUL": {
-      "baseline_age_days": 87,
+      "baseline_age_days": 88,
       "data_age_status": "CURRENT",
       "fundamental_status": "CURRENT",
       "last_event_path": null,
@@ -251,7 +251,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -266,7 +266,7 @@
       ]
     },
     "IMCD": {
-      "baseline_age_days": 143,
+      "baseline_age_days": 144,
       "data_age_status": "CURRENT",
       "fundamental_status": "CURRENT",
       "last_event_path": null,
@@ -280,13 +280,13 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": []
     },
     "LEU": {
-      "baseline_age_days": 136,
+      "baseline_age_days": 137,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/LEU/official_results/36f0d224ee2ef083c5c2.json",
@@ -300,7 +300,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": "2026-12-16T15:26:55Z",
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -317,7 +317,7 @@
       ]
     },
     "MOD": {
-      "baseline_age_days": 143,
+      "baseline_age_days": 144,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/MOD/official_results/e91cbca419c45a55a9cd.json",
@@ -331,7 +331,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -347,7 +347,7 @@
       ]
     },
     "MSM": {
-      "baseline_age_days": 171,
+      "baseline_age_days": 172,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/MSM/official_results/33482fe99ea5b4969a7d.json",
@@ -361,7 +361,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -377,7 +377,7 @@
       ]
     },
     "OKLO": {
-      "baseline_age_days": 134,
+      "baseline_age_days": 135,
       "data_age_status": "CURRENT",
       "fundamental_status": "CURRENT",
       "last_event_path": null,
@@ -391,7 +391,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -406,7 +406,7 @@
       ]
     },
     "PLMR": {
-      "baseline_age_days": 137,
+      "baseline_age_days": 138,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/PLMR/official_results/771ab98e796c4b174ceb.json",
@@ -417,9 +417,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "OPEN",
-          "consecutive_failures": 5,
+          "consecutive_failures": 6,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-19T10:06:31Z",
+          "last_error_at": "2026-12-20T10:12:10Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -437,7 +437,7 @@
       ]
     },
     "POWL": {
-      "baseline_age_days": 138,
+      "baseline_age_days": 139,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/POWL/official_results/5adfd355975f3e9f4fd9.json",
@@ -448,9 +448,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "OPEN",
-          "consecutive_failures": 5,
+          "consecutive_failures": 6,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-19T10:06:31Z",
+          "last_error_at": "2026-12-20T10:12:10Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -468,7 +468,7 @@
       ]
     },
     "ROR.L": {
-      "baseline_age_days": 137,
+      "baseline_age_days": 138,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/ROR.L/reporting_centre/6e7606c92a76b30cf946.json",
@@ -482,13 +482,13 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": []
     },
     "SNA": {
-      "baseline_age_days": 149,
+      "baseline_age_days": 150,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/SNA/official_results/76cf11698ef8826369ff.json",
@@ -502,7 +502,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": "2026-12-17T11:00:32Z",
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -519,7 +519,7 @@
       ]
     },
     "TMDX": {
-      "baseline_age_days": 137,
+      "baseline_age_days": 138,
       "data_age_status": "STALE",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/TMDX/official_results/45f1358ee7034e64637f.json",
@@ -530,9 +530,9 @@
       "source_health": {
         "official_results": {
           "circuit_state": "OPEN",
-          "consecutive_failures": 5,
+          "consecutive_failures": 6,
           "last_error": "HTTPError: HTTP Error 403: Forbidden",
-          "last_error_at": "2026-12-19T10:06:31Z",
+          "last_error_at": "2026-12-20T10:12:10Z",
           "last_success_at": "2026-12-14T20:59:02Z"
         },
         "sec_submissions": {
@@ -550,21 +550,21 @@
       ]
     },
     "TXRH": {
-      "baseline_age_days": 135,
-      "data_age_status": "CURRENT",
-      "fundamental_status": "CURRENT",
+      "baseline_age_days": 136,
+      "data_age_status": "STALE",
+      "fundamental_status": "STALE_DATA",
       "last_event_path": null,
       "last_source_change_at": null,
       "peer_review_required": true,
       "peer_status": "PEER_UPDATE_DETECTED",
-      "review_required": false,
+      "review_required": true,
       "source_health": {
         "official_results": {
           "circuit_state": "CLOSED",
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
@@ -575,11 +575,12 @@
         }
       },
       "warnings": [
-        "sec_submissions: HTTPError: HTTP Error 403: Forbidden"
+        "sec_submissions: HTTPError: HTTP Error 403: Forbidden",
+        "BASELINE_OLDER_THAN_STALE_THRESHOLD"
       ]
     },
     "WKL": {
-      "baseline_age_days": 136,
+      "baseline_age_days": 137,
       "data_age_status": "CURRENT",
       "fundamental_status": "NEW_DATA_DETECTED",
       "last_event_path": "data/source_events/WKL/regulated_news/7f87c4961612da893c06.json",
@@ -607,7 +608,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         }
       },
       "warnings": [
@@ -616,7 +617,7 @@
       ]
     },
     "WSM": {
-      "baseline_age_days": 115,
+      "baseline_age_days": 116,
       "data_age_status": "CURRENT",
       "fundamental_status": "CURRENT",
       "last_event_path": null,
@@ -628,7 +629,7 @@
           "consecutive_failures": 0,
           "last_error": null,
           "last_error_at": null,
-          "last_success_at": "2026-12-19T10:06:31Z"
+          "last_success_at": "2026-12-20T10:12:10Z"
         },
         "sec_submissions": {
           "circuit_state": "CLOSED",
