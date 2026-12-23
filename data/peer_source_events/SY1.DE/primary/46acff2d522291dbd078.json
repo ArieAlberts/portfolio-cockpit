@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "CRDA.L"
+  ],
+  "detected_at": "2026-12-23T11:33:48Z",
+  "event_id": "46acff2d522291dbd078",
+  "execution_effect": "NONE",
+  "new_fingerprint": "8a313293e7289260687742a098fd8c6317a4125dcdb97427a64878016e000ba7",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 147,
+    "selected_link_count": 34,
+    "visible_text_chars": 6951
+  },
+  "old_fingerprint": "9e1d71472204fd91f934bc1aa05da46d7a37d8ed4e20f1c0728fe42c0de55218",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 147,
+    "selected_link_count": 34,
+    "visible_text_chars": 6951
+  },
+  "peer_ticker": "SY1.DE",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "HIGH",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://www.symrise.com/investors/financial-results/"
+}
