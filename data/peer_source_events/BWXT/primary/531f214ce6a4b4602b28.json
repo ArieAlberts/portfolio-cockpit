@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "LEU"
+  ],
+  "detected_at": "2026-12-27T11:13:23Z",
+  "event_id": "531f214ce6a4b4602b28",
+  "execution_effect": "NONE",
+  "new_fingerprint": "03e4c1428450346773adac5b44a219c5811e1f680d766af13be650f17ec0ff39",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 40,
+    "selected_link_count": 7,
+    "visible_text_chars": 2874
+  },
+  "old_fingerprint": "00ddb87c2762e10526ed5e267f01a453377131c71b0c54db5f20eb91b4a0142c",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 40,
+    "selected_link_count": 7,
+    "visible_text_chars": 2868
+  },
+  "peer_ticker": "BWXT",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://investors.bwxt.com/"
+}

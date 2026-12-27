@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "ESI"
+  ],
+  "detected_at": "2026-12-27T11:13:23Z",
+  "event_id": "eefd0fdd2261ff26ea4a",
+  "execution_effect": "NONE",
+  "new_fingerprint": "9d28c56516336fb8bf170d335af4100a0ab016809e3d6538d63440dcc87092bf",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 103,
+    "selected_link_count": 9,
+    "visible_text_chars": 5064
+  },
+  "old_fingerprint": "edc2199acdc9e7899129c583f63d30b7989b8f50a0720931340d5ede21417ba4",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 102,
+    "selected_link_count": 8,
+    "visible_text_chars": 5060
+  },
+  "peer_ticker": "KWR",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://investors.quakerhoughton.com/"
+}

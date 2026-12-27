@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "MSM"
+  ],
+  "detected_at": "2026-12-27T11:13:23Z",
+  "event_id": "567e77e7e28d91b6dd6d",
+  "execution_effect": "NONE",
+  "new_fingerprint": "5360c28740184324aaa01ca001c70a34bc9a10ff79787af73c3e282faff11096",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 94,
+    "selected_link_count": 7,
+    "visible_text_chars": 3589
+  },
+  "old_fingerprint": "bea4910187936f23d92be96d9e86c62f5f8b5c57d1fdc32f08eece5724ad8097",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 94,
+    "selected_link_count": 7,
+    "visible_text_chars": 3607
+  },
+  "peer_ticker": "WCC",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://investors.wesco.com/"
+}
