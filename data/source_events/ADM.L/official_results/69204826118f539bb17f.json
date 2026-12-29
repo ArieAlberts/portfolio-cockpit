@@ -1,0 +1,26 @@
+{
+  "detected_at": "2026-12-29T12:40:02Z",
+  "event_id": "69204826118f539bb17f",
+  "execution_effect": "NONE",
+  "new_fingerprint": "f5d78f4cf3e1b636961fa64e21dce2a08d84ee04252316ba462e98913c1b99b7",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 161,
+    "selected_link_count": 86,
+    "visible_text_chars": 6030
+  },
+  "old_fingerprint": "35a5fce5ae9de5ac8c38c714b30fdc62caf8fb3d6cc9d4c0fa3a10e3ac9d3546",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 257,
+    "selected_link_count": 5,
+    "visible_text_chars": 10790
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_results",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "ADM.L",
+  "url": "https://admiralgroup.co.uk/investor-relations/results-reports-and-presentations"
+}
