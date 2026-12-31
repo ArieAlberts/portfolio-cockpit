@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": "\"92dda352f8ddc2334f6b259734dd5aeb\"",
+      "etag": "\"b45d12f4c45178a4c0840a1d7b46dad6\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -20,7 +20,7 @@
     "ADM.L:official_results": {
       "etag": null,
       "fingerprint": "f5d78f4cf3e1b636961fa64e21dce2a08d84ee04252316ba462e98913c1b99b7",
-      "last_modified": "Wed, 30 Dec 2026 11:40:09 GMT",
+      "last_modified": "Thu, 31 Dec 2026 06:29:26 GMT",
       "last_observed_change_at": "2026-12-29T12:40:02Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"d8d17a01e990341b97a87c7448e1ba2c\"",
+      "etag": "\"a261b251b424038a49bc4e6bf6252380\"",
       "fingerprint": "238969b32e76137fc418c9ea6081288af03df48f684cb3aed1490bbfb13d21e8",
       "last_modified": null,
       "last_observed_change_at": "2026-12-18T10:37:02Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"b2f1bd0310ee1b94591d68d44bad1785\"",
+      "etag": "\"d5a2134b238e851eb495ec1d4905064d\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -194,7 +194,7 @@
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"91f62eb6fe5ab9633d97acc3ff808126\"",
+      "etag": "\"c74a92058e2e5c81b88d40cff85a715d\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -210,23 +210,23 @@
       "url": "https://investors.modine.com/financials/quarterly-results/default.aspx"
     },
     "MSM:official_results": {
-      "etag": null,
-      "fingerprint": "b8947db60db0d97114ceee1efc6b52cb93ddbe35182a464cbd33a2742c33940d",
+      "etag": "W/\"-778100981\"",
+      "fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
       "last_modified": null,
-      "last_observed_change_at": "2026-12-30T11:56:45Z",
+      "last_observed_change_at": "2026-12-31T12:24:27Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 56,
-        "selected_link_count": 5,
-        "visible_text_chars": 1687
+        "link_count": 0,
+        "selected_link_count": 0,
+        "visible_text_chars": 17260
       },
       "ticker": "MSM",
       "url": "https://investor.mscdirect.com/quarterly-results"
     },
     "OKLO:official_results": {
-      "etag": "\"f8ec7a442b7a89d59aa31f2c06ce634f\"",
+      "etag": null,
       "fingerprint": "cf6b32994fa3a3b5a614e6cafb3f0fc97ad00e16983e4f0c696294c625655272",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -234,9 +234,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 32,
+        "link_count": 33,
         "selected_link_count": 2,
-        "visible_text_chars": 3822
+        "visible_text_chars": 3821
       },
       "ticker": "OKLO",
       "url": "https://investor.oklo.com/overview/default.aspx"
@@ -322,7 +322,7 @@
       "url": "https://investors.transmedics.com/news-releases/"
     },
     "TXRH:official_results": {
-      "etag": "\"3706da74e48d871f13cea1b1f146de94\"",
+      "etag": null,
       "fingerprint": "b1c70e85ef76889531b85bfaa1ee9b6c46a22cb481b11fe66f0e46aed88b2211",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -330,17 +330,17 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 29,
+        "link_count": 30,
         "selected_link_count": 5,
-        "visible_text_chars": 1634
+        "visible_text_chars": 1622
       },
       "ticker": "TXRH",
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1798631101\"",
+      "etag": "\"1798718375\"",
       "fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
-      "last_modified": "Wed, 30 Dec 2026 11:45:01 GMT",
+      "last_modified": "Thu, 31 Dec 2026 11:59:35 GMT",
       "last_observed_change_at": "2026-12-12T19:43:40Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",
