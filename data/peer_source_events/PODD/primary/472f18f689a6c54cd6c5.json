@@ -1,0 +1,29 @@
+{
+  "dependent_targets": [
+    "TMDX"
+  ],
+  "detected_at": "2027-01-01T12:53:54Z",
+  "event_id": "472f18f689a6c54cd6c5",
+  "execution_effect": "NONE",
+  "new_fingerprint": "04abfa6b2be7e412370fbe9bd6baae748610752951bb99186d82f4bbb839e90e",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 39,
+    "selected_link_count": 5,
+    "visible_text_chars": 26006
+  },
+  "old_fingerprint": "80e0cb0d5f7c6189fd13320b747ba7ada148791bb680aa619bead5f6f8910b09",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 38,
+    "selected_link_count": 4,
+    "visible_text_chars": 25874
+  },
+  "peer_ticker": "PODD",
+  "requires_peer_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_quality": "FALLBACK_STATIC_OR_IR_PAGE",
+  "status": "PEER_SOURCE_CHANGED",
+  "url": "https://investors.insulet.com/news/news-details/2026/Insulet-Reports-Second-Quarter-2026-Results/default.aspx"
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sources": {
     "ABX:official_results": {
-      "etag": "\"b45d12f4c45178a4c0840a1d7b46dad6\"",
+      "etag": "\"a807fbb4cd645b8cb531e693799a08ad\"",
       "fingerprint": "3f8bfbf931a72b44d384dd240b2bebdd827f614422a8713a70813f0ec85a1863",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -20,7 +20,7 @@
     "ADM.L:official_results": {
       "etag": null,
       "fingerprint": "f5d78f4cf3e1b636961fa64e21dce2a08d84ee04252316ba462e98913c1b99b7",
-      "last_modified": "Thu, 31 Dec 2026 06:29:26 GMT",
+      "last_modified": "Fri, 01 Jan 2027 11:33:21 GMT",
       "last_observed_change_at": "2026-12-29T12:40:02Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
@@ -98,7 +98,7 @@
       "url": "https://investors.dicks.com/overview/"
     },
     "EMN:official_results": {
-      "etag": "\"a261b251b424038a49bc4e6bf6252380\"",
+      "etag": "\"3458b2423a8d27536ab39c309d5a3393\"",
       "fingerprint": "238969b32e76137fc418c9ea6081288af03df48f684cb3aed1490bbfb13d21e8",
       "last_modified": null,
       "last_observed_change_at": "2026-12-18T10:37:02Z",
@@ -130,7 +130,7 @@
       "url": "https://www.ero.com/investors/reports-and-filings/"
     },
     "ESI:official_results": {
-      "etag": "\"d5a2134b238e851eb495ec1d4905064d\"",
+      "etag": "\"3dd62ea39dfc4bfd2caa357cbe17a388\"",
       "fingerprint": "8bc26f33d86b6734994c823ce48f7312e6911997dc0c383995d57336290a018b",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -146,7 +146,7 @@
       "url": "https://ir.elementsolutionsinc.com/Investors/Overview/"
     },
     "FUL:official_results": {
-      "etag": null,
+      "etag": "\"a46cd19d61b2d6973eef1da7fb3732b2\"",
       "fingerprint": "efb107c117ecac3d55592c9fce6955d5e5ca72a50b5bd8b35d0636f97c2467f8",
       "last_modified": null,
       "last_observed_change_at": "2026-10-06T11:50:46Z",
@@ -154,9 +154,9 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 73,
+        "link_count": 72,
         "selected_link_count": 5,
-        "visible_text_chars": 4117
+        "visible_text_chars": 4122
       },
       "ticker": "FUL",
       "url": "https://investors.hbfuller.com/"
@@ -178,7 +178,7 @@
       "url": "https://www.imcdgroup.com/investors/investor-news"
     },
     "LEU:official_results": {
-      "etag": null,
+      "etag": "\"3621ca6c804a54433af832e97cddb820\"",
       "fingerprint": "6cf39a74bfde8c7c685aa9fd1a0444388b143b80e6c95cb600d2afbe648d85b0",
       "last_modified": null,
       "last_observed_change_at": "2026-12-17T11:00:32Z",
@@ -186,15 +186,15 @@
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 24,
+        "link_count": 23,
         "selected_link_count": 4,
-        "visible_text_chars": 1524
+        "visible_text_chars": 1542
       },
       "ticker": "LEU",
       "url": "https://investors.centrusenergy.com/financial-information/quarterly-results"
     },
     "MOD:official_results": {
-      "etag": "\"c74a92058e2e5c81b88d40cff85a715d\"",
+      "etag": "\"8c938809056a67a4ce3c27c238747f1e\"",
       "fingerprint": "6cb8ca9b07c89fdd5be35382ba35f73fc0f4ff601ad929e3abc89decbb24beb9",
       "last_modified": null,
       "last_observed_change_at": "2026-11-17T13:31:33Z",
@@ -210,7 +210,7 @@
       "url": "https://investors.modine.com/financials/quarterly-results/default.aspx"
     },
     "MSM:official_results": {
-      "etag": "W/\"-778100981\"",
+      "etag": "W/\"762428709\"",
       "fingerprint": "c18fbf192f8697e91444b95581c52428956c16e66c17d27767529a3ecee80c7b",
       "last_modified": null,
       "last_observed_change_at": "2026-12-31T12:24:27Z",
@@ -220,7 +220,7 @@
         "fingerprint_mode": "RELEVANT_LINKS",
         "link_count": 0,
         "selected_link_count": 0,
-        "visible_text_chars": 17260
+        "visible_text_chars": 18947
       },
       "ticker": "MSM",
       "url": "https://investor.mscdirect.com/quarterly-results"
@@ -291,16 +291,16 @@
     },
     "SNA:official_results": {
       "etag": null,
-      "fingerprint": "19f41e5b151049b1c47a187ae3176fdc8cebd500669ced80ce8217dabc6e286d",
+      "fingerprint": "958821f4c8cd1d4950f2185cfe613cec6573f43a81a2dd1b183efdf6547ad1e4",
       "last_modified": null,
-      "last_observed_change_at": "2026-10-28T10:38:02Z",
+      "last_observed_change_at": "2027-01-01T12:53:35Z",
       "mode": "HTML_PAGE",
       "source_id": "official_results",
       "summary": {
         "fingerprint_mode": "RELEVANT_LINKS",
-        "link_count": 204,
-        "selected_link_count": 133,
-        "visible_text_chars": 7078
+        "link_count": 205,
+        "selected_link_count": 134,
+        "visible_text_chars": 7095
       },
       "ticker": "SNA",
       "url": "https://www.snapon.com/EN/Investors/Financial-Information/Quarterly-Earnings"
@@ -338,9 +338,9 @@
       "url": "https://investor.texasroadhouse.com/financials/quarterly-results/default.aspx"
     },
     "WKL:regulated_news": {
-      "etag": "\"1798718375\"",
+      "etag": "\"1798797481\"",
       "fingerprint": "9faa1b9d764a30961ae6cc91ddb322e2dfef931a0a90bfc167a9bdde67a92611",
-      "last_modified": "Thu, 31 Dec 2026 11:59:35 GMT",
+      "last_modified": "Fri, 01 Jan 2027 09:58:01 GMT",
       "last_observed_change_at": "2026-12-12T19:43:40Z",
       "mode": "HTML_PAGE",
       "source_id": "regulated_news",

@@ -1,0 +1,26 @@
+{
+  "detected_at": "2027-01-01T12:53:35Z",
+  "event_id": "71540ed796accdae6147",
+  "execution_effect": "NONE",
+  "new_fingerprint": "958821f4c8cd1d4950f2185cfe613cec6573f43a81a2dd1b183efdf6547ad1e4",
+  "new_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 205,
+    "selected_link_count": 134,
+    "visible_text_chars": 7095
+  },
+  "old_fingerprint": "19f41e5b151049b1c47a187ae3176fdc8cebd500669ced80ce8217dabc6e286d",
+  "old_summary": {
+    "fingerprint_mode": "RELEVANT_LINKS",
+    "link_count": 204,
+    "selected_link_count": 133,
+    "visible_text_chars": 7078
+  },
+  "requires_standardization": true,
+  "schema_version": 2,
+  "score_update_allowed": false,
+  "source_id": "official_results",
+  "status": "NEW_DATA_DETECTED",
+  "ticker": "SNA",
+  "url": "https://www.snapon.com/EN/Investors/Financial-Information/Quarterly-Earnings"
+}
